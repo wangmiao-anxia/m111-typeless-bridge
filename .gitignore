@@ -1,0 +1,10 @@
+build/
+native/
+exports/
+*.obj
+*.exe
+*.dll
+*.wav
+*.ogg
+*.log
+
